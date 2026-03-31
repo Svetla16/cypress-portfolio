@@ -1,0 +1,13 @@
+{
+  "name": "cypress-portfolio",
+  "version": "1.0.0",
+  "description": "Cypress E2E test suite for SauceDemo — automation portfolio project",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}
